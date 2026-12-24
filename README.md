@@ -50,3 +50,12 @@ JavaScript syntax and simulated game logic checked, including 90 unique draws an
 ## Version 10: La Smorfia di Famiglia
 
 The 9 original family themes (91–99) are separate from the traditional 1–90 meanings. All have English, Spanish and Italian copy, with THE BELLY unchanged as the title. Burgundy number tiles and dark green collectible cards distinguish the family extension. A profile-specific collection tracks family numbers discovered by rolling, not by manual lookup. The default game edition is 1–99; select Classica for 1–90. The editions retain independent host draws and player cards; previous saved games migrate to Classica. Family cards have 10 columns, 15 numbers, and 5 numbers per row. Snapshot links include the edition; old links still load Classica. The dream matcher separately labels family associations as original, not traditional. Replace all five files together on GitHub Pages.
+
+## Version 11: Strider dark-mode fix
+The site declares its original light palette and Strider uses an embedded high-resolution PNG instead of inline SVG, keeping his original drawing and cream background together. This avoids many browser automatic darkening heuristics. System-wide colour inversion or browser overrides may still change all screen colours. All five files can be replaced together; saved game data is unchanged.
+
+## Version 12: Integrated numbers
+All 99 numbers share the same lookup grid and game-board styling, including player cards. The separate family collection panel is no longer displayed; existing discovery history remains saved internally. Family numbers reveal the special dark-green multilingual card only when opened or rolled. Dream matches use the normal result layout and link to the full number card. Both game editions and Strider dark-mode protection remain intact.
+
+## Version 13: Merry Christmas!
+Number 100 joins the ordinary grid and expanded game mode (1–100). A roll of 00 + 0 represents 100; the legendary Christmas card appears only after opening or rolling it. All three languages are included. The classic edition stays at 1–90. Existing 1–99 game data migrates into 1–100 without replacing cards or clearing draws; generate a new card if you want a chance to have 100 on it. Old 99-edition shared snapshots still work.
