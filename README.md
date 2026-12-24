@@ -15,13 +15,17 @@ Extract the ZIP and open `index.html` in a browser. Keep all four site files tog
 
 A public repository and public Pages site expose the family names, including Eowyn's name. Share only if your family is comfortable with that. Dream text stays in the current page's memory, and profiles, recent numbers and game state are stored in the browser's local storage, not in GitHub. A draw snapshot URL includes only called numbers.
 
+## Update an existing GitHub site
+
+Extract this version and upload the files to the root of your existing repository, replacing the previous files. Commit to the existing `main` branch. Your Pages address and local saved profiles/cards remain unchanged.
+
 ## How to play
 
-- **Fortuna:** tap the dice to reveal a uniformly random number from 1 to 90. This is separate from the host's game draws.
+- **Fortuna & Tombola:** one tab with a 3D tumbling virtual numbered cube. Choose Fortuna for a free 1–90 draw (repeats allowed), Tombola for a draw without repeats, or Cartella for your personal card. The felt game table includes a 3D throw, progress bars and milestone celebrations. The cube is a visual animation of the randomly selected number, not a physical 90-sided die.
 - **Numeri:** type or tap any number to see the classic Neapolitan phrase and original translations in English, Spanish, and Italian.
 - **Sogni:** describe a dream in any of the three languages. The offline interpreter identifies words/phrases using the 90 classic entries and 203 curated secondary associations with multilingual synonyms. It explains the associations in three languages. It is not a generative AI model and cannot interpret every dream or understand context/negation. No matches are invented. Folklore only, not predictions. Some classic meanings contain adult humor.
 - **Tombola:** choose one host to draw without repeats and read the meanings aloud. Everyone else selects their profile, opens My card, and taps announced numbers. Cards contain 15 distinct numbers, 5 in each row; Ambo/Terno/Quaterna/Cinquina require 2/3/4/5 in the same row, and Tombola requires all 15. Optionally share a snapshot link to highlight called numbers. There is no automatic live sync between devices. Start a new game on the host and clear player marks before a new round.
-- **Famiglia:** names and icons only, except Eowyn — THE BELLY. Tap the small star for the surprise.
+- **Home / La Famiglia:** immediately below the Buon Natale greeting, names and icons only, except Eowyn — THE BELLY. Tap the small star for the surprise.
 
 ## Traditional source
 
@@ -29,4 +33,4 @@ The traditional number associations are part of Neapolitan folklore. Reference: 
 
 ## Checks
 
-JavaScript syntax and automated logic checks passed: 90 classic records, 203 secondary entries, example dream matching in three languages, 1,000 generated tombola cards, and the no-repeat draw logic. Full visual browser testing was unavailable in the creation environment.
+JavaScript syntax and simulated game logic checked, including 90 unique draws and 1,000 valid cards. Actual browser rendering has not been tested.
