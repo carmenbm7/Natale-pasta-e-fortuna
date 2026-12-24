@@ -39,3 +39,7 @@ JavaScript syntax and simulated game logic checked, including 90 unique draws an
 - Two projected 3D ten-sided gemstone dice, burgundy tens and emerald units, with gold lettering and tumbling animation. The underlying result remains uniformly selected from 1–90 (or the remaining numbers in host mode); the two dice visually encode that result.
 - Original scalable illustrated family symbols and consistent navigation/game icons. No external assets needed.
 - Personal greetings, Post-its, Strider and existing local saved game data preserved.
+
+## Version 6
+- Family portraits personalised: Laura with a cheese-covered pasta dish; Rikki as a chef with a roast turkey; Ezra with a four-leaf clover and bicycle; Jose with an espresso cup, saucer and tiny spoon; Loli with an open book and rose.
+- No changes to gameplay, messages or local saved game data.
