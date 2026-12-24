@@ -34,3 +34,8 @@ The traditional number associations are part of Neapolitan folklore. Reference: 
 ## Checks
 
 JavaScript syntax and simulated game logic checked, including 90 unique draws and 1,000 valid cards. Actual browser rendering has not been tested.
+
+## Version 5
+- Two projected 3D ten-sided gemstone dice, burgundy tens and emerald units, with gold lettering and tumbling animation. The underlying result remains uniformly selected from 1–90 (or the remaining numbers in host mode); the two dice visually encode that result.
+- Original scalable illustrated family symbols and consistent navigation/game icons. No external assets needed.
+- Personal greetings, Post-its, Strider and existing local saved game data preserved.
