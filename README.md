@@ -46,3 +46,7 @@ JavaScript syntax and simulated game logic checked, including 90 unique draws an
 
 ## Version 9
 - Updated only Rikki and Strider portraits: roast turkey with a chef hat; smooth front-facing flat border collie with a tiny pink tongue. All other family icons and gameplay preserved.
+
+## Version 10: La Smorfia di Famiglia
+
+The 9 original family themes (91–99) are separate from the traditional 1–90 meanings. All have English, Spanish and Italian copy, with THE BELLY unchanged as the title. Burgundy number tiles and dark green collectible cards distinguish the family extension. A profile-specific collection tracks family numbers discovered by rolling, not by manual lookup. The default game edition is 1–99; select Classica for 1–90. The editions retain independent host draws and player cards; previous saved games migrate to Classica. Family cards have 10 columns, 15 numbers, and 5 numbers per row. Snapshot links include the edition; old links still load Classica. The dream matcher separately labels family associations as original, not traditional. Replace all five files together on GitHub Pages.
