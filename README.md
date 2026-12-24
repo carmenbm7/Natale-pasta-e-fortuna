@@ -25,7 +25,7 @@ Extract this version and upload the files to the root of your existing repositor
 - **Numeri:** type or tap any number to see the classic Neapolitan phrase and original translations in English, Spanish, and Italian.
 - **Sogni:** describe a dream in any of the three languages. The offline interpreter identifies words/phrases using the 90 classic entries and 203 curated secondary associations with multilingual synonyms. It explains the associations in three languages. It is not a generative AI model and cannot interpret every dream or understand context/negation. No matches are invented. Folklore only, not predictions. Some classic meanings contain adult humor.
 - **Tombola:** choose one host to draw without repeats and read the meanings aloud. Everyone else selects their profile, opens My card, and taps announced numbers. Cards contain 15 distinct numbers, 5 in each row; Ambo/Terno/Quaterna/Cinquina require 2/3/4/5 in the same row, and Tombola requires all 15. Optionally share a snapshot link to highlight called numbers. There is no automatic live sync between devices. Start a new game on the host and clear player marks before a new round.
-- **Home / La Famiglia:** immediately below the Buon Natale greeting, names and icons only, except Eowyn — THE BELLY. Tap the small star for the surprise.
+- **Home / La Famiglia:** immediately below the Buon Natale greeting, names and icons only, except Eowyn — THE BELLY. Includes Strider, with a stylised fluffy black-and-white border collie portrait. Selecting a family profile updates the personalised greeting beneath Buon Natale; Rikki gets two tilted adhesive-paper-style sticky notes. Tap the small star for the surprise.
 
 ## Traditional source
 
