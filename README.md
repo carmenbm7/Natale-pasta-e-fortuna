@@ -43,3 +43,6 @@ JavaScript syntax and simulated game logic checked, including 90 unique draws an
 ## Version 6
 - Family portraits personalised: Laura with a cheese-covered pasta dish; Rikki as a chef with a roast turkey; Ezra with a four-leaf clover and bicycle; Jose with an espresso cup, saucer and tiny spoon; Loli with an open book and rose.
 - No changes to gameplay, messages or local saved game data.
+
+## Version 9
+- Updated only Rikki and Strider portraits: roast turkey with a chef hat; smooth front-facing flat border collie with a tiny pink tongue. All other family icons and gameplay preserved.
